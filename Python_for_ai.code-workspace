@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"interactiveWindow.executeWithShiftEnter": true,
+		"workbench.tree.indent": 20
+	}
+}
